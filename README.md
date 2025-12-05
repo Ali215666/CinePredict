@@ -1,6 +1,6 @@
-# MovieInsightML
+# CinePredict
 
-MovieInsightML is an end-to-end machine learning project for extracting predictive insights from movie metadata and plot summaries. It addresses two supervised learning tasks: estimating box-office revenue through regression and identifying a movie's primary genre through multiclass classification.
+CinePredict is an end-to-end machine learning project for extracting predictive insights from movie metadata and plot summaries. It addresses two supervised learning tasks: estimating box-office revenue through regression and identifying a movie's primary genre through multiclass classification.
 
 The project emphasizes the complete machine learning workflow, from exploratory data analysis and preprocessing to feature engineering, model comparison, evaluation, and lightweight model export. Most learning algorithms and evaluation utilities are implemented directly with NumPy to make their underlying mechanics easier to study.
 
@@ -80,7 +80,7 @@ The notebook also explores relationships between overview length, sentiment, pop
 
 ```text
 .
-├── MovieInsightML_Group18.ipynb  # Complete analysis and model implementation
+├── CinePredict_Group18.ipynb     # Complete analysis and model implementation
 └── README.md                     # Project documentation
 ```
 
@@ -105,7 +105,7 @@ pip install numpy pandas matplotlib tensorflow notebook
 
 1. Clone the repository.
 2. Place the movie dataset in the project directory as `train.csv`.
-3. Open `MovieInsightML_Group18.ipynb` in Jupyter Notebook, JupyterLab, VS Code, or Google Colab.
+3. Open `CinePredict_Group18.ipynb` in Jupyter Notebook, JupyterLab, VS Code, or Google Colab.
 4. Update any environment-specific dataset paths in the implementation section.
 5. Run the notebook cells in order.
 
@@ -117,4 +117,4 @@ After training the linear regression model, the notebook transfers its learned p
 
 ## Scope
 
-MovieInsightML is an educational machine learning project. Its predictions should be interpreted as experimental results rather than production-grade financial forecasts or definitive genre labels.
+CinePredict is an educational machine learning project. Its predictions should be interpreted as experimental results rather than production-grade financial forecasts or definitive genre labels.
